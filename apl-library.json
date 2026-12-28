@@ -1,0 +1,20 @@
+{
+  "name": "lambda_dev_server",
+  "package": "lambda-dev-server",
+  "version": "1.0.0",
+  "title": "مكتبة lambda_dev_server للغة APL",
+  "description": "مكتبة lambda_dev_server للغة APL. كلمات عربية للغة APL تلف حزمة lambda_dev_server.",
+  "entry": "lambda_dev_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lambda-dev-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lambda_dev_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lambda_dev_server"
+}
