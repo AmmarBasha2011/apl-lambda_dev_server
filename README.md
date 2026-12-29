@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة lambda_dev_server للغة APL
 
 مكتبة lambda_dev_server للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lambda_dev_server`.
